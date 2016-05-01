@@ -6,3 +6,5 @@ Execute the included jar under terminal or by just clicking.
 ![](http://img15.hostingpics.net/pics/645342Screenshotfrom20160501115032.png)
 ![](http://img15.hostingpics.net/pics/871937Screenshotfrom20160501115054.png)
 ![](http://img15.hostingpics.net/pics/773149Screenshotfrom20160501115111.png)
+# You could contribute
+Many others functionalities are missing, it does just the needed, but could be improved. You're welcome to add new tags and options.
